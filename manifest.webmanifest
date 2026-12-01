@@ -1,0 +1,8 @@
+{
+  "name": "KCG Consulting \u2014 Southern Oregon",
+  "short_name": "KCG Consulting",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17241A",
+  "theme_color": "#19281D"
+}
