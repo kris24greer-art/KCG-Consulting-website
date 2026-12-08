@@ -813,15 +813,19 @@
         <div class="lg:col-span-5 space-y-5">
           <div class="dk-card p-6 rounded-2xl border space-y-4">
             <!-- OWNER PHOTO SLOT: Replace ./owner-photo.jpg in your site folder with your headshot -->
-            <div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#11151C] border border-[#C87A4B]/35 flex flex-col items-center justify-center text-center p-4">
-              <img id="owner-photo-img" src="" data-owner-src="owner-photo.jpg" alt="Kris Greer — Founder of KCG Consulting" class="hidden absolute inset-0 w-full h-full object-cover" onload="this.classList.remove('hidden'); document.getElementById('owner-photo-placeholder').classList.add('hidden');" onerror="this.classList.add('hidden');" />
-              <div id="owner-photo-placeholder" class="flex flex-col items-center justify-center gap-2.5">
-                <div class="w-16 h-16 rounded-full bg-[#C87A4B]/15 border border-[#C87A4B]/45 flex items-center justify-center text-[#E2A87C]">
-                  <i data-lucide="user" class="w-8 h-8"></i>
+            <div class="relative w-full max-w-[320px] mx-auto aspect-[4/5] rounded-2xl overflow-hidden bg-[#0B0E13] border border-[#C87A4B]/45 shadow-2xl ring-1 ring-white/10 flex flex-col items-center justify-center text-center">
+              <img id="owner-photo-img" src="" data-owner-src="owner-photo.jpg" alt="Kris Greer — Founder of KCG Consulting" class="hidden absolute inset-0 w-full h-full object-cover object-[50%_18%]" onload="this.classList.remove('hidden'); document.getElementById('owner-photo-placeholder').classList.add('hidden'); document.getElementById('owner-photo-caption').classList.remove('hidden');" onerror="this.classList.add('hidden');" />
+              <div id="owner-photo-caption" class="hidden absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D1015]/95 via-[#0D1015]/55 to-transparent px-4 pt-10 pb-3.5 text-left pointer-events-none">
+                <p class="text-sm font-bold text-white leading-tight">Kris Greer</p>
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-[#E2A87C] mt-0.5">Founder · KCG Consulting</p>
+              </div>
+              <div id="owner-photo-placeholder" class="flex flex-col items-center justify-center gap-3 p-6">
+                <div class="w-20 h-20 rounded-full bg-[#C87A4B]/15 border border-[#C87A4B]/45 flex items-center justify-center text-[#E2A87C]">
+                  <i data-lucide="user" class="w-9 h-9"></i>
                 </div>
                 <div>
                   <p class="text-sm font-bold text-white">Owner Photo · Kris Greer</p>
-                  <p class="text-xs text-stone-400 mt-0.5">Drop <span class="text-[#E2A87C] font-mono">owner-photo.jpg</span> in your site folder to display</p>
+                  <p class="text-xs text-stone-400 mt-1">Drop <span class="text-[#E2A87C] font-mono">owner-photo.jpg</span> in your site folder</p>
                 </div>
               </div>
             </div>
@@ -1005,7 +1009,7 @@
   </div>
 
   <!-- HIDDEN OWNER PORTAL (FULL-SCREEN OVERLAY: CRM + TRAFFIC DATA CENTER) -->
-  <div id="owner-portal-overlay" class="hidden fixed inset-0 z-50 bg-[#111813] flex-col">
+  <div id="owner-portal-overlay" class="hidden fixed inset-0 z-50 bg-[#0D1015] flex-col">
     <!-- Top Portal Switcher -->
     <div class="bg-[#0D140F] border-b border-[#2E3F33] px-4 h-12 flex items-center justify-between gap-3 shrink-0">
       <div class="flex items-center gap-2">
@@ -1026,9 +1030,9 @@
     </div>
 
     <!-- CRM Pane -->
-    <div id="portal-pane-crm" class="flex-1 bg-[#111813] relative">
+    <div id="portal-pane-crm" class="flex-1 bg-[#0D1015] relative">
       <iframe id="crm-iframe" title="KCG Consulting CRM" class="w-full h-full border-0"></iframe>
-      <div id="crm-canvas-note" class="hidden absolute inset-0 flex items-center justify-center p-6 bg-[#111813]">
+      <div id="crm-canvas-note" class="hidden absolute inset-0 flex items-center justify-center p-6 bg-[#0D1015]">
         <div class="dk-card max-w-md w-full p-6 rounded-2xl border border-[#E06226] text-center space-y-3">
           <h3 class="text-lg font-bold text-white">Desktop CRM Ready on Live Site</h3>
           <p class="text-xs text-stone-300 leading-relaxed">
@@ -1040,7 +1044,7 @@
     </div>
 
     <!-- Website Traffic & Clicks Data Center Pane -->
-    <div id="portal-pane-traffic" class="hidden flex-1 overflow-y-auto p-4 sm:p-6 bg-[#111813]">
+    <div id="portal-pane-traffic" class="hidden flex-1 overflow-y-auto p-4 sm:p-6 bg-[#0D1015]">
       <div class="max-w-6xl mx-auto space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
@@ -1108,7 +1112,7 @@
     </div>
   </div>
 
-  <footer class="border-t border-[#2A3F2F] bg-[#101A13] py-6 px-4 text-center text-xs text-stone-400">
+  <footer class="border-t border-white/10 bg-[#090B0F] py-6 px-4 text-center text-xs text-stone-400">
     <span id="secret-footer-trigger" class="cursor-default select-none">&copy; 2026 KCG Consulting</span> · Central Point, Oregon · Local Contractor Matching &amp; Growth
   </footer>
 
@@ -1466,7 +1470,7 @@
               <span class="truncate pr-2">${lbl.replace(/</g, '&lt;')}</span>
               <span class="font-bold text-[#FDC480] shrink-0">${cnt}</span>
             </div>
-            <div class="h-1.5 rounded-full bg-[#141C16] overflow-hidden">
+            <div class="h-1.5 rounded-full bg-[#11151C] overflow-hidden">
               <div class="h-full bg-[#E06226] rounded-full" style="width:${Math.max(6, Math.round((cnt/maxC)*100))}%"></div>
             </div>
           </div>
@@ -1474,7 +1478,7 @@
 
         // Recent log
         document.getElementById('tr-recent-log').innerHTML = t.log.length ? t.log.map((item) => `
-          <div class="flex items-center justify-between py-1 border-b border-[#29382D]">
+          <div class="flex items-center justify-between py-1 border-b border-white/10">
             <span><strong class="${item.type === 'Click' ? 'text-[#FDC480]' : 'text-[#98C2A1]'}">${item.type}</strong> · ${item.label.replace(/</g, '&lt;')}</span>
             <span class="text-stone-400 shrink-0">${item.device} · ${item.at}</span>
           </div>
@@ -1491,7 +1495,7 @@
               datasets: [{
                 label: 'Page Views',
                 data: [t.views.home||0, t.views.referrals||0, t.views.contractors||0, t.views.webdev||0, t.views.about||0, t.views.reviews||0, t.views.contact||0],
-                backgroundColor: ['#E06226', '#98C2A1', '#FDC480', '#4A6B52', '#D97706', '#6B8F71'],
+                backgroundColor: ['#C87A4B', '#E2A87C', '#94A3B8', '#D08B5E', '#64748B', '#B4693D', '#CBD5E1'],
                 borderRadius: 6
               }]
             },
@@ -1499,8 +1503,8 @@
               responsive: true, maintainAspectRatio: false,
               plugins: { legend: { display: false } },
               scales: {
-                x: { ticks: { color: '#C5D4C8', font: { size: 11 } }, grid: { display: false } },
-                y: { beginAtZero: true, ticks: { color: '#9CA99F', precision: 0 }, grid: { color: 'rgba(152,194,161,0.1)' } }
+                x: { ticks: { color: '#CBD5E1', font: { size: 11 } }, grid: { display: false } },
+                y: { beginAtZero: true, ticks: { color: '#94A3B8', precision: 0 }, grid: { color: 'rgba(148,163,184,0.12)' } }
               }
             }
           });
