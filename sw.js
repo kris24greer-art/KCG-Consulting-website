@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kcg-owner-hub-v1';
+const CACHE_NAME = 'kcg-obsidian-v4';
 const CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './app-icon-192.png', './app-icon.png'];
 
 self.addEventListener('install', (event) => {

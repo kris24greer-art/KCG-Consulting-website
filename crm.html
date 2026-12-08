@@ -201,10 +201,10 @@
         <button id="home-kpi-outreach" type="button" class="dk-card text-left p-4 rounded-xl border shadow-sm hover:border-[#C87A4B] transition">
           <div class="flex items-center justify-between text-xs font-medium text-stone-400">
             <span>Contact Made / Attempts</span>
-            <i data-lucide="phone-call" class="w-4 h-4 text-emerald-400"></i>
+            <i data-lucide="phone-call" class="w-4 h-4 text-[#E2A87C]"></i>
           </div>
           <p class="text-2xl font-bold text-stone-100 mt-1"><span id="kpi-made">0</span> <span class="text-sm font-medium text-stone-400">/ <span id="kpi-attempts">0</span></span></p>
-          <p id="kpi-reach-rate" class="text-[11px] text-emerald-400 mt-0.5">0% reach · View breakdown ▾</p>
+          <p id="kpi-reach-rate" class="text-[11px] text-[#E2A87C] mt-0.5">0% reach · View breakdown ▾</p>
         </button>
 
         <button id="home-kpi-followups" type="button" class="dk-card text-left p-4 rounded-xl border shadow-sm hover:border-amber-500 transition">
@@ -577,9 +577,9 @@
         <div class="dk-card p-4 rounded-xl border shadow-sm">
           <div class="flex items-center justify-between text-xs font-medium text-stone-400">
             <span>Earned &amp; Ready to Pay</span>
-            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E2A87C]"></i>
           </div>
-          <p id="comm-kpi-earned" class="text-2xl font-bold text-emerald-400 mt-1">$0</p>
+          <p id="comm-kpi-earned" class="text-2xl font-bold text-[#E2A87C] mt-1">$0</p>
           <p id="comm-kpi-earned-sub" class="text-[11px] text-stone-400 mt-0.5">0 completed jobs</p>
         </div>
 
@@ -624,7 +624,7 @@
 
           <div class="space-y-2.5 text-xs">
             <div class="dk-sub p-3 rounded-lg border grid grid-cols-12 items-center gap-2">
-              <div class="col-span-4 font-semibold text-emerald-300">Tier 1 <span class="block text-[10px] font-normal text-stone-400">Small / Quick Fix</span></div>
+              <div class="col-span-4 font-semibold text-[#E2A87C]">Tier 1 <span class="block text-[10px] font-normal text-stone-400">Small / Quick Fix</span></div>
               <div class="col-span-4"><label class="block text-[10px] text-stone-400">Avg Value ($)</label><input id="rate-t1-val" type="number" min="100" step="100" class="dk-input w-full px-2 py-1 rounded border font-semibold" /></div>
               <div class="col-span-4"><label class="block text-[10px] text-stone-400">Rate (%)</label><input id="rate-t1-pct" type="number" min="1" max="100" step="0.5" class="dk-input w-full px-2 py-1 rounded border font-semibold" /></div>
             </div>
@@ -904,7 +904,7 @@
           <div class="dk-card rounded-xl border border-[#C87A4B]/40 p-4 space-y-3">
             <div class="flex items-center justify-between gap-2">
               <h4 class="text-xs font-semibold uppercase tracking-wider text-[#E2A87C]">Cost &amp; Commissions</h4>
-              <span class="text-xs font-bold text-emerald-400">Your Payout: <span id="rec-comm-payout">$0</span></span>
+              <span class="text-xs font-bold text-[#E2A87C]">Your Payout: <span id="rec-comm-payout">$0</span></span>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
               <div>
@@ -1373,7 +1373,7 @@
 
       function getJobStage(jt) {
         if (!jt) return { label: 'Inquiry', pct: 0, cls: 'bg-stone-800 text-stone-300' };
-        if (jt.completedDone || jt.endDate) return { label: 'Completed', pct: 100, cls: 'bg-emerald-900/70 text-emerald-300' };
+        if (jt.completedDone || jt.endDate) return { label: 'Completed', pct: 100, cls: 'bg-[#1E2530] text-[#E2A87C]' };
         if (jt.startedDone) return { label: 'Work Started', pct: 75, cls: 'bg-orange-900/70 text-orange-300' };
         if (jt.acceptedDone) return { label: 'Accepted', pct: 50, cls: 'bg-amber-900/70 text-amber-300' };
         if (jt.quotedDone) return { label: 'Quoted', pct: 25, cls: 'bg-sky-900/70 text-sky-300' };
@@ -1383,7 +1383,7 @@
       function tierBadgeClass(scale) {
         if (scale === 'Tier 3') return 'bg-orange-950/80 text-orange-300 border-orange-700/50';
         if (scale === 'Tier 2') return 'bg-amber-950/80 text-amber-300 border-amber-700/50';
-        return 'bg-emerald-950/80 text-emerald-300 border-emerald-700/50';
+        return 'bg-[#161B23] text-[#E2A87C] border-[#C87A4B]/40';
       }
 
       function getGoalStats() {
@@ -1699,7 +1699,7 @@
                   <span class="mt-0.5 inline-block px-2 py-0.2 rounded-full text-[10px] font-semibold border ${tierBadgeClass(l.workScale)}">${escapeHtml(l.workScale)}</span>
                 </td>
                 <td class="py-3 px-4 text-xs">
-                  <span class="px-2 py-0.5 rounded-full font-semibold ${l.contactMade ? 'bg-emerald-900/60 text-emerald-300' : 'bg-stone-800 text-stone-400'}">${l.contactMade ? 'Contact Made' : 'Not Reached'}</span>
+                  <span class="px-2 py-0.5 rounded-full font-semibold ${l.contactMade ? 'bg-[#1E2530] text-[#E2A87C]' : 'bg-stone-800 text-stone-400'}">${l.contactMade ? 'Contact Made' : 'Not Reached'}</span>
                   <div class="text-[11px] text-stone-400 mt-0.5">${l.contactAttempts} attempt${l.contactAttempts === 1 ? '' : 's'}</div>
                 </td>
                 <td class="py-3 px-4 min-w-[140px]">
@@ -1769,7 +1769,7 @@
           const pending = getPendingUpdates(l);
           const badges = pending.length
             ? pending.map((x) => `<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-900/60 text-amber-300">${escapeHtml(x)}</span>`).join('')
-            : '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-900/60 text-emerald-300">Up to Date</span>';
+            : '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[#1E2530] text-[#E2A87C]">Up to Date</span>';
           return `
             <div class="p-3.5 hover:bg-white/5 flex flex-col md:flex-row md:items-center justify-between gap-3">
               <div class="space-y-1">
@@ -1971,7 +1971,7 @@
 
         const cmBtn = document.getElementById('btn-toggle-contact-made');
         cmBtn.textContent = l.contactMade ? 'Contact Made ✓' : 'Mark Contact Made';
-        cmBtn.className = l.contactMade ? 'px-2.5 py-1 text-[11px] font-semibold rounded-lg border border-emerald-700 bg-emerald-950 text-emerald-300' : 'px-2.5 py-1 text-[11px] font-semibold rounded-lg border border-[#313C4E] bg-[#11151C] text-stone-300';
+        cmBtn.className = l.contactMade ? 'px-2.5 py-1 text-[11px] font-semibold rounded-lg border border-[#C87A4B]/45 bg-[#11151C] text-[#E2A87C]' : 'px-2.5 py-1 text-[11px] font-semibold rounded-lg border border-[#313C4E] bg-[#11151C] text-stone-300';
 
         document.getElementById('rec-attempts-count').textContent = String(l.contactAttempts || 0);
         document.getElementById('rec-activity-list').innerHTML = (l.activityLog || []).length
@@ -2019,7 +2019,7 @@
               <p class="text-sm font-semibold text-stone-100 truncate">${escapeHtml(c.name)}</p>
               <p class="text-xs text-stone-400 truncate">${escapeHtml(c.phone)} · ${escapeHtml(c.email)}</p>
             </div>
-            <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full shrink-0 ${c.kind === 'deal' ? 'bg-emerald-950 text-emerald-300' : 'bg-orange-950 text-orange-300'}">${c.kind === 'deal' ? 'Deal' : 'Retrieval'}</span>
+            <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full shrink-0 ${c.kind === 'deal' ? 'bg-[#11151C] text-[#E2A87C]' : 'bg-orange-950 text-orange-300'}">${c.kind === 'deal' ? 'Deal' : 'Retrieval'}</span>
           </button>
         `).join('');
       }
@@ -2454,7 +2454,7 @@
         if (stage === 'Completed') {
           bucket = 'earned';
           payoutStatus = 'Earned · Ready to Pay';
-          statusCls = 'bg-emerald-900/70 text-emerald-300';
+          statusCls = 'bg-[#1E2530] text-[#E2A87C]';
           whenPays = `Pays ${l.payoutDate || nextFridayFrom(jt.endDate || localDateStr(0))}`;
         } else if (stage === 'Work Started') {
           bucket = 'pending';
@@ -2578,7 +2578,7 @@
                 <div class="text-stone-300 font-medium mt-0.5">${fmtMoney(c.jobValue)}</div>
               </td>
               <td class="py-3 px-4 text-xs">
-                <span class="font-bold text-emerald-400 text-sm">${fmtMoney(c.commAmt)}</span>
+                <span class="font-bold text-[#E2A87C] text-sm">${fmtMoney(c.commAmt)}</span>
                 <div class="text-stone-400">${c.ratePct}% rate</div>
               </td>
               <td class="py-3 px-4 text-xs"><span class="px-2 py-0.5 rounded-full font-semibold ${c.statusCls}">${escapeHtml(c.payoutStatus)}</span></td>
@@ -2707,7 +2707,7 @@
                 <a href="mailto:${escapeHtml(c.email)}" class="text-stone-400 hover:underline block truncate max-w-[160px]">${escapeHtml(c.email)}</a>
               </td>
               <td class="py-3 px-4 text-xs text-stone-200">
-                <div><strong>${c.assigned}</strong> assigned · <strong class="text-emerald-400">${c.closed}</strong> closed</div>
+                <div><strong>${c.assigned}</strong> assigned · <strong class="text-[#E2A87C]">${c.closed}</strong> closed</div>
               </td>
               <td class="py-3 px-4 text-xs">
                 <div class="font-bold text-[#E2A87C]">${closeRate}% close</div>

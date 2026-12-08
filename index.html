@@ -1363,7 +1363,7 @@
         if (isLocalSandbox) {
           document.getElementById('crm-canvas-note').classList.remove('hidden');
         } else if (!crmIframe.src) {
-          crmIframe.src = ['.', 'crm.html'].join('/');
+          crmIframe.src = ['.', 'crm.html?v=obsidian4'].join('/');
         }
         renderTrafficDashboard();
       }
