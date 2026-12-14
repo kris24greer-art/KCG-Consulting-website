@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+ * KCG Consulting: Timeless Low-Glare Pine-Charcoal, Warm Parchment & Mineral Sage
+ * Organic dark surfaces (#121514 -> #1B201E), soft warm parchment (#EBE8E0),
+ * and calm mineral sage (#8FA899 / #A9C2B3) designed for zero eye fatigue.
+ * Strict 2-Font Architecture: Newsreader (Editorial Display) + Inter (UI/Body)
+ * ========================================================================== */
+
+:root {
+  --bg-canvas: #121514;
+  --bg-depth: #161a18;
+  --bg-surface: #1b201e;
+  --bg-surface-elevated: #212825;
+  --border-subtle: rgba(235, 232, 224, 0.08);
+  --border-strong: rgba(235, 232, 224, 0.16);
+
+  --ink-primary: #ebe8e0;
+  --ink-secondary: #b9b8b0;
+  --ink-muted: #888a84;
+
+  --accent: #8fa899;
+  --accent-hover: #7c9686;
+  --accent-soft: #a9c2b3;
+
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.type-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 3.5vw, 3.1rem);
+  font-weight: 400;
+  line-height: 1.09;
+  letter-spacing: -0.02em;
+}
+
+.type-subhead {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.type-body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.68;
+}
+
+.type-sm {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+/* Soft, low-glare ambient botanical sage wash */
+.ambient-sage {
+  background-image: radial-gradient(
+    70% 48% at 50% 0%,
+    rgba(143, 168, 153, 0.06) 0%,
+    rgba(18, 21, 20, 0) 72%
+  );
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0.01;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-enter {
+  animation: heroReveal 700ms var(--ease-out-expo) both;
+}
+
+.hero-enter-delay-1 {
+  animation: heroReveal 700ms var(--ease-out-expo) 120ms both;
+}
+
+.hero-enter-delay-2 {
+  animation: heroReveal 700ms var(--ease-out-expo) 220ms both;
+}
+
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 640ms var(--ease-out-expo),
+    transform 640ms var(--ease-out-expo);
+}
+
+/* Explicit Property Transitions */
+.t-surface {
+  transition:
+    background-color 180ms var(--ease-out-expo),
+    border-color 180ms var(--ease-out-expo),
+    color 180ms var(--ease-out-expo),
+    opacity 180ms var(--ease-out-expo);
+}
+
+.t-transform {
+  transition:
+    transform 260ms var(--ease-out-expo),
+    opacity 260ms var(--ease-out-expo);
+}
+
+.t-width {
+  transition: width 320ms var(--ease-out-expo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-enter,
+  .hero-enter-delay-1,
+  .hero-enter-delay-2,
+  .reveal-hidden,
+  .reveal-visible {
+    animation: none;
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .t-surface,
+  .t-transform,
+  .t-width {
+    transition: none;
+  }
+}
