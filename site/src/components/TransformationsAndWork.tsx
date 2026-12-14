@@ -97,10 +97,37 @@ export function TransformationsAndWork() {
         </Reveal>
 
         <Reveal delayMs={80}>
-          <div className="mt-10 overflow-hidden rounded-lg border border-white/10 bg-[#1b201e]">
-            <div className="flex items-center justify-between border-b border-white/[0.08] bg-[#161a18] px-5 py-2.5 text-xs font-medium">
-              <span className="text-[#888a84]">Before · Original site</span>
-              <span className="text-[#a9c2b3]">After · KCG Consulting build</span>
+          <div className="mt-10 overflow-hidden rounded-lg border border-white/12 bg-[#1b201e]">
+            <div className="grid grid-cols-2 sm:grid-cols-3 items-center border-b border-white/[0.1] bg-[#161a18] px-4 py-3.5 sm:px-6 gap-2">
+              <button
+                type="button"
+                onClick={() => setSliderPos(92)}
+                className="inline-flex items-center gap-2.5 text-left group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#a9c2b3] rounded"
+              >
+                <span className="inline-flex items-center rounded border border-white/20 bg-[#232926] px-3 py-1 text-xs sm:text-sm font-bold tracking-[0.12em] uppercase text-[#ebe8e0] group-hover:border-white/40 t-surface">
+                  Before
+                </span>
+                <span className="hidden sm:inline type-sm text-[#b9b8b0] group-hover:text-[#ebe8e0] t-surface">
+                  Original site
+                </span>
+              </button>
+
+              <span className="hidden sm:block text-center text-xs font-medium uppercase tracking-[0.14em] text-[#888a84]">
+                Drag to compare
+              </span>
+
+              <button
+                type="button"
+                onClick={() => setSliderPos(8)}
+                className="inline-flex items-center justify-end gap-2.5 text-right group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#a9c2b3] rounded"
+              >
+                <span className="hidden sm:inline type-sm font-medium text-[#ebe8e0] group-hover:text-[#a9c2b3] t-surface">
+                  KCG Consulting build
+                </span>
+                <span className="inline-flex items-center rounded bg-[#8fa899] px-3 py-1 text-xs sm:text-sm font-bold tracking-[0.12em] uppercase text-[#0f1311] group-hover:bg-[#a9c2b3] t-surface">
+                  After
+                </span>
+              </button>
             </div>
 
             <div
@@ -150,10 +177,10 @@ export function TransformationsAndWork() {
 
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-y-0 z-30 w-0.5 bg-[#a9c2b3]"
+                className="pointer-events-none absolute inset-y-0 z-30 w-[2.5px] bg-[#a9c2b3] shadow-[0_0_16px_rgba(169,194,179,0.55)]"
                 style={{ left: `${sliderPos}%` }}
               >
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-white/35 bg-[#121514]/92 text-[#ebe8e0] shadow-lg">
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#a9c2b3] bg-[#121514]/95 text-[#ebe8e0] shadow-xl">
                   <MoveHorizontal className="h-5 w-5" />
                 </div>
               </div>
