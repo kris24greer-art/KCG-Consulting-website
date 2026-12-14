@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Bell, MessageSquare, PhoneMissed, Play, RotateCcw, Star } from 'lucide-react';
 import { SIMULATOR_SCENARIOS, type SimulatorNicheId } from '../data/studioData';
+import { trackSiteEvent } from '../utils/siteAnalytics';
 import { Reveal } from './Reveal';
 
 interface LeadEngineSimulatorProps {
@@ -41,6 +42,7 @@ export function LeadEngineSimulator({
   useEffect(() => () => clearTimers(), []);
 
   const playSimulation = () => {
+    trackSiteEvent('simulator_play', scenario.label);
     clearTimers();
     setIsPlaying(true);
     setStepIdx(0);
@@ -94,6 +96,7 @@ export function LeadEngineSimulator({
                   type="button"
                   aria-selected={nicheId === item.id}
                   onClick={() => {
+                    trackSiteEvent('simulator_niche', item.label);
                     clearTimers();
                     setIsPlaying(false);
                     setNicheId(item.id);

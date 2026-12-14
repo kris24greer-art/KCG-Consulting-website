@@ -3,10 +3,6 @@ import { ArrowDownRight, Menu, Phone, X } from 'lucide-react';
 import { HERO_PROOF_POINTS, STUDIO } from '../data/studioData';
 import { KcgMark } from './KcgMark';
 
-interface NavbarAndHeroProps {
-  onOpenOwnerHub: () => void;
-}
-
 const NAV_LINKS = [
   { href: '#demo', label: 'Demo' },
   { href: '#work', label: 'Work' },
@@ -14,7 +10,7 @@ const NAV_LINKS = [
   { href: '#about', label: 'About' },
 ];
 
-export function NavbarAndHero({ onOpenOwnerHub }: NavbarAndHeroProps) {
+export function NavbarAndHero() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -131,16 +127,6 @@ export function NavbarAndHero({ onOpenOwnerHub }: NavbarAndHeroProps) {
                 {link.label}
               </a>
             ))}
-            <button
-              type="button"
-              onClick={() => {
-                setMenuOpen(false);
-                onOpenOwnerHub();
-              }}
-              className="text-left type-sm text-[#888a84] hover:text-[#ebe8e0] t-surface pt-2"
-            >
-              Owner Hub
-            </button>
           </nav>
 
           <div className="space-y-4 border-t border-white/10 pt-6">

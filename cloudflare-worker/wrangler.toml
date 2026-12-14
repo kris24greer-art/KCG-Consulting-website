@@ -1,0 +1,9 @@
+name = "kcg-hub-api"
+main = "kcg-hub-worker.js"
+compatibility_date = "2026-12-13"
+
+# Run once to create your KV namespace, then paste the returned id below:
+#   npx wrangler kv namespace create KCG_HUB_KV
+# [[kv_namespaces]]
+# binding = "KCG_HUB_KV"
+# id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"

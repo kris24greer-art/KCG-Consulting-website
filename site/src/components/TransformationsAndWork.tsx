@@ -7,6 +7,7 @@ import {
 } from 'react';
 import { ArrowUpRight, MoveHorizontal } from 'lucide-react';
 import { BEFORE_AFTER_CASES, LIVE_DEMO_LINKS } from '../data/studioData';
+import { trackSiteEvent } from '../utils/siteAnalytics';
 import { Reveal } from './Reveal';
 
 export function TransformationsAndWork() {
@@ -197,6 +198,7 @@ export function TransformationsAndWork() {
                   href={demo.url}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackSiteEvent('demo_click', demo.title)}
                   className="group block rounded-lg border border-white/10 bg-[#1b201e] overflow-hidden hover:border-[#a9c2b3]/55 t-surface"
                 >
                   <div className="aspect-[16/10] w-full overflow-hidden bg-[#121514] border-b border-white/[0.07]">

@@ -50,7 +50,11 @@ export interface OwnerHubLeadPreview {
   id: string;
   businessName: string;
   ownerName: string;
+  phone?: string;
+  email?: string;
   planLabel: string;
+  inquiry?: 'demo' | 'audit';
+  notes?: string;
   stage: string;
   contractValue6Mo: number;
   submittedAt: string;
@@ -79,13 +83,16 @@ export const STUDIO = {
   heroImageSrc: '/images/hero-studio.webp',
   founderPhotoSrc: '/images/kris-greer.webp',
   workerEndpoint: 'https://kcg-agent.kris24greer.workers.dev',
+  hubWorkerUrl: '',
   web3formsEndpoint: 'https://api.web3forms.com/submit',
   web3formsAccessKey: '4993c78a-49a4-4805-b093-4295218be7e1',
+  ownerHubUrl: '/owner-hub/',
+  ownerPinSalt: 'kcg-owner-hub-pin-v2:',
+  ownerPinHash: 'b70d3bff6ce366586c72175e5e5751994ea77860fba57ce9841961b4ce3c5ef8',
   foundingDiscount: 500,
   foundingSpotsTotal: 5,
   foundingSpotsClaimed: 3,
   initialCommitmentMonths: 6,
-  ownerPin: '2026',
 } as const;
 
 export const CONCIERGE_KNOWLEDGE = `

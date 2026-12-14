@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { ArrowRight, MessageSquare, Send, X } from 'lucide-react';
 import { CONCIERGE_KNOWLEDGE, STUDIO, type AgentPrefillData } from '../data/studioData';
+import { trackSiteEvent } from '../utils/siteAnalytics';
 import { KcgMark } from './KcgMark';
 
 interface ChatMessage {
@@ -137,7 +138,10 @@ export function ConciergeDrawer({ onJumpToContact }: ConciergeDrawerProps) {
       {!open && (
         <button
           type="button"
-          onClick={() => setOpen(true)}
+          onClick={() => {
+            trackSiteEvent('concierge_open');
+            setOpen(true);
+          }}
           aria-label="Open KCG Website Concierge"
           className="fixed right-5 bottom-5 z-40 inline-flex h-12 items-center gap-2.5 rounded-full border border-white/14 bg-[#1b201e]/95 backdrop-blur-md px-5 type-sm font-medium text-[#ebe8e0] shadow-2xl hover:border-[#a9c2b3] t-surface"
         >
