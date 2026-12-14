@@ -154,13 +154,13 @@ export function NavbarAndHero() {
       >
         <img
           src={STUDIO.heroImageSrc}
-          alt="KCG Consulting matte slate studio desk overlooking misty Pacific Northwest evergreens"
-          className="absolute inset-0 h-full w-full object-cover object-[72%_center] sm:object-center opacity-75"
+          alt="KCG Consulting matte slate studio desk overlooking misty Pacific Northwest evergreens with active dark-mode web design display"
+          className="absolute inset-0 h-full w-full object-cover object-[72%_center] sm:object-center opacity-85"
           fetchPriority="high"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#121514]/97 via-[#121514]/84 to-[#121514]/35"
+          className="absolute inset-0 bg-gradient-to-r from-[#121514]/96 via-[#121514]/76 to-[#121514]/15"
         />
         <div
           aria-hidden="true"

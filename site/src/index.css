@@ -91,13 +91,21 @@ section[id] {
   line-height: 1.55;
 }
 
-/* Soft, low-glare ambient botanical sage wash */
+/* Soft, low-glare ambient sage wash + whisper-faint Southern Oregon mountain topography */
 .ambient-sage {
-  background-image: radial-gradient(
-    70% 48% at 50% 0%,
-    rgba(143, 168, 153, 0.06) 0%,
-    rgba(18, 21, 20, 0) 72%
-  );
+  background-image:
+    radial-gradient(
+      70% 48% at 50% 0%,
+      rgba(143, 168, 153, 0.065) 0%,
+      rgba(18, 21, 20, 0) 72%
+    ),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='720' viewBox='0 0 1200 720'%3E%3Cg fill='none' stroke='%23a9c2b3' stroke-width='0.85' stroke-opacity='0.034' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M-40 245 C 85 215, 165 130, 265 112 C 350 96, 420 185, 520 198 C 635 212, 715 95, 830 78 C 930 62, 1020 165, 1240 245'/%3E%3Cpath d='M-40 278 C 92 246, 175 162, 272 146 C 355 132, 428 214, 528 228 C 642 244, 725 132, 838 114 C 938 98, 1028 196, 1240 278'/%3E%3Cpath d='M-40 315 C 102 280, 188 198, 282 184 C 362 172, 436 248, 538 262 C 652 278, 738 172, 848 156 C 948 142, 1038 232, 1240 315'/%3E%3Cpath d='M-40 356 C 112 322, 200 242, 294 230 C 374 220, 448 286, 550 300 C 664 316, 752 218, 860 204 C 960 192, 1052 274, 1240 356'/%3E%3Cpath d='M-40 530 C 110 495, 225 410, 345 398 C 460 386, 540 468, 665 480 C 795 492, 910 390, 1030 378 C 1120 370, 1185 462, 1240 530'/%3E%3Cpath d='M-40 568 C 118 534, 232 452, 352 440 C 468 428, 548 506, 672 518 C 802 530, 918 432, 1038 420 C 1128 412, 1192 500, 1240 568'/%3E%3Cpath d='M-40 610 C 128 578, 242 498, 362 486 C 478 474, 558 548, 682 560 C 812 572, 928 478, 1048 466 C 1136 458, 1196 544, 1240 610'/%3E%3Cpath d='M745 148 C 788 122, 854 118, 892 146 C 918 166, 896 196, 845 198 C 794 200, 718 164, 745 148 Z'/%3E%3Cpath d='M192 178 C 232 154, 294 152, 326 178 C 348 196, 328 220, 282 222 C 236 224, 168 192, 192 178 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%, 1200px 720px;
+}
+
+.topo-field {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='720' viewBox='0 0 1200 720'%3E%3Cg fill='none' stroke='%23a9c2b3' stroke-width='0.85' stroke-opacity='0.024' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M-40 245 C 85 215, 165 130, 265 112 C 350 96, 420 185, 520 198 C 635 212, 715 95, 830 78 C 930 62, 1020 165, 1240 245'/%3E%3Cpath d='M-40 278 C 92 246, 175 162, 272 146 C 355 132, 428 214, 528 228 C 642 244, 725 132, 838 114 C 938 98, 1028 196, 1240 278'/%3E%3Cpath d='M-40 315 C 102 280, 188 198, 282 184 C 362 172, 436 248, 538 262 C 652 278, 738 172, 848 156 C 948 142, 1038 232, 1240 315'/%3E%3Cpath d='M-40 530 C 110 495, 225 410, 345 398 C 460 386, 540 468, 665 480 C 795 492, 910 390, 1030 378 C 1120 370, 1185 462, 1240 530'/%3E%3Cpath d='M-40 568 C 118 534, 232 452, 352 440 C 468 428, 548 506, 672 518 C 802 530, 918 432, 1038 420 C 1128 412, 1192 500, 1240 568'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 1200px 720px;
 }
 
 @keyframes heroReveal {

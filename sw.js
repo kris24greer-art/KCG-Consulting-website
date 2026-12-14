@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kcg-pine-sage-v13';
+const CACHE_NAME = 'kcg-pine-sage-v14';
 const CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './app-icon-192.png', './app-icon.png'];
 
 self.addEventListener('install', (event) => {

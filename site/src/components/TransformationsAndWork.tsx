@@ -56,7 +56,7 @@ export function TransformationsAndWork() {
   return (
     <section
       id="work"
-      className="bg-[#121514] text-[#ebe8e0] border-t border-white/[0.06] py-24 sm:py-32"
+      className="bg-[#121514] topo-field text-[#ebe8e0] border-t border-white/[0.06] py-24 sm:py-32"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
